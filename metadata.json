@@ -1,0 +1,5 @@
+{
+  "name": "AI Thesis Tutor",
+  "description": "An expert AI tutor that guides users step-by-step to create a complete, well-structured thesis document in DOCX format, tailored to scientific or humanistic methodologies.",
+  "requestFramePermissions": []
+}
